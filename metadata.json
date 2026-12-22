@@ -1,0 +1,6 @@
+{
+  "name": "Smart Deal Dekho",
+  "description": "Hospitality marketing, brand promotion, and customer loyalty solutions across India for hotels, resorts, restaurants, clubs, and lifestyle venues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
